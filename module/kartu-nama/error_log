@@ -1,0 +1,9 @@
+[16-Aug-2025 12:59:46 Asia/Makassar] PHP Fatal error:  Uncaught Mpdf\MpdfImageException: Error parsing image file - image type not recognised, and not supported by GD imagecreate (https://absentajau.my.id/sw-content/avatar/avatar.jpg) in /home/absentaj/public_html/sw-library/pdf/mpdf/mpdf/src/Image/ImageProcessor.php:1406
+Stack trace:
+#0 /home/absentaj/public_html/sw-library/pdf/mpdf/mpdf/src/Image/ImageProcessor.php(1042): Mpdf\Image\ImageProcessor->imageError('https://absenta...', true, 'Error parsing i...')
+#1 /home/absentaj/public_html/sw-library/pdf/mpdf/mpdf/src/Tag/Img.php(276): Mpdf\Image\ImageProcessor->getImage('https://absenta...', true, true, '../../sw-conten...', false)
+#2 /home/absentaj/public_html/sw-library/pdf/mpdf/mpdf/src/Tag.php(243): Mpdf\Tag\Img->open(Array, Array, 53)
+#3 /home/absentaj/public_html/sw-library/pdf/mpdf/mpdf/src/Mpdf.php(13599): Mpdf\Tag->OpenTag('IMG', Array, Array, 53)
+#4 /home/absentaj/public_html/module/kartu-nama/print.php(171): Mpdf\Mpdf->WriteHTML(' <section class...')
+#5 {main}
+  thrown in /home/absentaj/public_html/sw-library/pdf/mpdf/mpdf/src/Image/ImageProcessor.php on line 1406

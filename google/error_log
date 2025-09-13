@@ -1,0 +1,18 @@
+[08-Sep-2025 07:09:58 UTC] PHP Warning:  include_once(../../sw-library/sw-config.php): failed to open stream: No such file or directory in /home/absentaj/public_html/google/index.php on line 2
+[08-Sep-2025 07:09:58 UTC] PHP Warning:  include_once(): Failed opening '../../sw-library/sw-config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/absentaj/public_html/google/index.php on line 2
+[08-Sep-2025 07:09:58 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 5
+[08-Sep-2025 07:09:58 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 5
+[08-Sep-2025 07:09:58 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 9
+[08-Sep-2025 07:09:58 UTC] PHP Notice:  Trying to get property 'tipe_api' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 13
+[09-Sep-2025 01:52:31 UTC] PHP Warning:  include_once(../../sw-library/sw-config.php): failed to open stream: No such file or directory in /home/absentaj/public_html/google/index.php on line 2
+[09-Sep-2025 01:52:31 UTC] PHP Warning:  include_once(): Failed opening '../../sw-library/sw-config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/absentaj/public_html/google/index.php on line 2
+[09-Sep-2025 01:52:32 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 5
+[09-Sep-2025 01:52:32 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 5
+[09-Sep-2025 01:52:32 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 9
+[09-Sep-2025 01:52:32 UTC] PHP Notice:  Trying to get property 'tipe_api' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 13
+[09-Sep-2025 01:59:23 UTC] PHP Warning:  include_once(../../sw-library/sw-config.php): failed to open stream: No such file or directory in /home/absentaj/public_html/google/index.php on line 2
+[09-Sep-2025 01:59:23 UTC] PHP Warning:  include_once(): Failed opening '../../sw-library/sw-config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/absentaj/public_html/google/index.php on line 2
+[09-Sep-2025 01:59:24 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 5
+[09-Sep-2025 01:59:24 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 5
+[09-Sep-2025 01:59:24 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 9
+[09-Sep-2025 01:59:24 UTC] PHP Notice:  Trying to get property 'tipe_api' of non-object in /home/absentaj/public_html/sw-library/sw-function.php(537) : eval()'d code(7) : eval()'d code on line 13
